@@ -9,7 +9,7 @@ TalentMatch es una plataforma web/desktop que conecta a ingenieros con proyectos
 ## Secciones Principales
 
 - **[Project Overview](Project-Overview)** — Qué es TalentMatch, vision y alcance
-**[StakeHolders](StatkeHolders)** — todos las personas que estan alrededor del sistema
+- **[StakeHolders](StatkeHolders)** — todos las personas que estan alrededor del sistema
 - **[Problem & Solution](Problem-&-Solution)** — El problema que resuelve
 - **[User Roles & Flows](User-Roles-&-Flows)** — Cómo interactúan empleados, managers y RR.HH.
 - **[Product Features](Product-Features)** — Funcionalidades principales

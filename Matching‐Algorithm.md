@@ -59,7 +59,7 @@ Porque el objetivo es **retención a largo plazo**, no solo llenar vacante hoy.
 |-----------|--------|
 | Puntaje ≥ 65% | "Candidato viable" — se muestra al manager |
 | Puntaje < 65% | Sistema informa al empleado "posibilidades bajas" pero NO bloquea solicitud |
-| Match ≥ 65% + Manager rechaza | Feedback obligatorio antes de cerrar |
+| Match ≥ 65% + Manager rechaza | Sistema muestra al empleado el % y habilidades del seleccionado (sin nombre) — no hay feedback manual del manager |
 | 2+ rechazos del mismo manager a empleado viable | Alerta a RR.HH. |
 
 ---

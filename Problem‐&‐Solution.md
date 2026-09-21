@@ -32,7 +32,7 @@ Cuando un ingeniero se aburre o siente que dejó de aprender, **no pide un cambi
 
 #### 3️⃣ **Argumento Económico para el Manager**
 - Reporte de Costo de Rotación: "Si pierdo este talento, costo $X. Si lo muevo, costo $Y. Ahorro: $Z"
-- Feedback obligatorio si rechaza a candidato de alto match
+- Si rechaza a candidato de alto match, el sistema le muestra automáticamente el % y las habilidades de quien sí fue seleccionado (anónimo)
 - Alertas a RR.HH. si rechaza 2+ veces a alguien viable
 
 ---
@@ -53,7 +53,7 @@ Empleado                      Sistema                      Manager
    |                             |     Manager ve ranking     |
    |                             |     + Costo de Rotación    |
    |                             |                            |
-   |<────────Match Aceptado──────────────Feedback del manager─|
+   |<────────Match Aceptado────────────────Decisión del manager─|
    |                             |                            |
    └──Se inicia transición───────> Notifica a RR.HH. para    |
    |                             |  formalizar cambio         |

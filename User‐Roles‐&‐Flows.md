@@ -10,7 +10,7 @@
 - Guarda "deseos" de habilidades que quiere aprender
 - Explora vacantes activas
 - Expresa interés en vacantes relevantes
-- Recibe feedback si es rechazado
+- Si es rechazado, ve el % y las habilidades de quien fue seleccionado (sin su nombre) — no recibe feedback directo del manager
 - Participa en pulsos trimestrales de satisfacción
 
 **Dashboard principal:**
@@ -28,7 +28,7 @@
 - Revisa ranking de candidatos (ordenado por Puntaje Final)
 - Ve Match Score + Career Impact + Costo de Rotación
 - Acepta o rechaza candidatos
-- Si rechaza candidato de match ≥65%, feedback es OBLIGATORIO
+- Si rechaza candidato de match ≥65%, el sistema notifica automáticamente al empleado (% y habilidades del seleccionado, sin nombre) — el manager no da feedback manual
 - Cada 12 meses justifica por qué empleados continúan en el proyecto
 
 **Panel principal:**
@@ -77,8 +77,9 @@
    
 4. **Resultado**
    - Si acepta manager: se inicia onboarding al nuevo proyecto
-   - Si rechaza: recibe feedback + recomendaciones de mejora
-   - Espera 3 meses antes de reaplicar a la misma vacante
+   - Cada match/rotación confirmada le informa al empleado que sus rotaciones y mejoras de habilidades aumentan sus probabilidades de aparecer en el reporte de recomendación (top 10 por antigüedad/habilidades/rotaciones) que ven los líderes ejecutivos para decisiones de ascenso
+   - Si rechaza: NO recibe feedback directo del manager. El sistema le muestra el % y las habilidades/conocimientos de la persona que sí fue seleccionada, sin mostrar su nombre
+   - Espera 6 meses antes de reaplicar a la misma vacante
 
 5. **Engagement**
    - Pulso trimestral (1 tap: Bien/Neutral/Mal)
@@ -97,7 +98,7 @@
    
 3. **Decisión**
    - Acepta: se inicia transición formal con RR.HH.
-   - Rechaza: si match ≥ 65%, DEBE dar feedback estructurado
+   - Rechaza: el sistema notifica automáticamente al empleado con el % y las habilidades del candidato seleccionado (sin nombre) — el manager no da feedback manual
    
 4. **Monitoreo**
    - Si rechaza 2+ veces a alguien viable → alerta a RR.HH.
@@ -121,5 +122,5 @@ Empleado expresa interés ← Sistema + Match Scoring → Manager revisa
       Acepta o Rechaza
             ↓
         Si ACEPTA → Match Confirmado ✅
-        Si RECHAZA + match alto → Feedback obligatorio
+        Si RECHAZA + match alto → Empleado ve % y habilidades del seleccionado (anónimo)
 ```
